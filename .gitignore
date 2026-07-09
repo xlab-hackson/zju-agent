@@ -10,8 +10,6 @@ build/
 *.db
 *.sqlite
 downloads/
-account.txt
 .local-data/
-login-ZJU/
-fiz/
-HANDOFF.md
+
+
