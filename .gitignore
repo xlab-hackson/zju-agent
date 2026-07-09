@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.turbo/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+downloads/
+account.txt
+.local-data/
+login-ZJU/
+fiz/
+HANDOFF.md
